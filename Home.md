@@ -10,6 +10,8 @@ That's how to use the app!!
 When you run the application you will see default added Students,Classrooms and Lectures.
 
 When you click on a student you will be able to see students scheduler. Or when you click on a lecture you will see the details about the course.
+
+
 ![{B856A1CC-DEAB-4699-990C-D8D6AEE3B3B9}](https://github.com/user-attachments/assets/d924e613-9bf6-427f-8ffe-daa7ab8c269a) 
 ![{5C78E3F0-F645-4CF6-99F5-208678C64699}](https://github.com/user-attachments/assets/d188623d-1506-4030-9160-2d1228bc51ef)
 
